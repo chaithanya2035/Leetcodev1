@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 76 | 77 |
-| Medium | 48 | 52 |
+| Medium | 49 | 53 |
 | Hard | 2 | 2 |
-| **Total** | **126** | **131** |
+| **Total** | **127** | **132** |
 
-126 problem(s), 126 solution file(s) in this repository.
+127 problem(s), 127 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-07).
 > 5 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-0
 
 | Language | Files |
 |----------|------:|
-| Python3 | 124 |
+| Python3 | 125 |
 | Java | 1 |
 | Python | 1 |
 
@@ -110,7 +110,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (48)</summary>
+<details><summary><b>Medium</b> (49)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -154,6 +154,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Python3 | [folder](Medium/1358-number-of-substrings-containing-all-three-characters/) |
 | 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Python3 | [folder](Medium/1441-build-an-array-with-stack-operations/) |
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Python3 | [folder](Medium/1846-maximum-element-after-decreasing-and-rearranging/) |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Python3 | [folder](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python3 | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
 | 2221 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | Python3 | [folder](Medium/2221-find-triangular-sum-of-an-array/) |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Python3 | [folder](Medium/2567-minimum-score-by-changing-two-elements/) |

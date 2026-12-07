@@ -1,15 +1,19 @@
 class Solution:
-    def rotate(self, nums: List[int], k: int) -> None:
+    def rotate(self, nums: list[int], k: int) -> None:
         """
         Do not return anything, modify nums in-place instead.
         """
-        count = k%len(nums)
-        if not nums:
-            return 
-        if count == 0:
-            return 
+        nums[:] = nums[::-1]
+        k = k%len(nums)
         
-        nums[count:],nums[:count] = nums[:-count] , nums[-count:]
+        def rotate(s,e,nums):
+            while s < e:
+                nums[s] = nums[s]^nums[e]
+                nums[e] = nums[s]^nums[e]
+                nums[s] = nums[s]^nums[e]
+                s+=1
+                e-=1
 
-
+        rotate(0,k-1,nums)
+        rotate(k,len(nums)-1,nums)
         

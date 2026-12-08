@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (63)
+## Array (64)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -56,6 +56,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1991 [Find the Middle Index in Array](Easy/1991-find-the-middle-index-in-array/) - Easy
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 - #2221 [Find Triangular Sum of an Array](Medium/2221-find-triangular-sum-of-an-array/) - Medium
+- #2256 [Minimum Average Difference](Medium/2256-minimum-average-difference/) - Medium
 - #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
 - #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
 - #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
@@ -278,13 +279,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 
-## Prefix Sum (7)
+## Prefix Sum (8)
 
 - #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
 - #238 [Product of Array Except Self](Medium/0238-product-of-array-except-self/) - Medium
 - #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
 - #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
 - #1991 [Find the Middle Index in Array](Easy/1991-find-the-middle-index-in-array/) - Easy
+- #2256 [Minimum Average Difference](Medium/2256-minimum-average-difference/) - Medium
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 

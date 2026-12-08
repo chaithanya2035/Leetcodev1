@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (62)
+## Array (63)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -17,6 +17,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
 - #66 [Plus One](Easy/0066-plus-one/) - Easy
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #78 [Subsets](Medium/0078-subsets/) - Medium
 - #81 [Search in Rotated Sorted Array II](Medium/0081-search-in-rotated-sorted-array-ii/) - Medium
 - #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
@@ -159,7 +160,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
-## Two Pointers (23)
+## Two Pointers (24)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -167,6 +168,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #26 [Remove Duplicates from Sorted Array](Easy/0026-remove-duplicates-from-sorted-array/) - Easy
 - #27 [Remove Element](Easy/0027-remove-element/) - Easy
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #82 [Remove Duplicates from Sorted List II](Medium/0082-remove-duplicates-from-sorted-list-ii/) - Medium
 - #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
 - #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
@@ -203,6 +205,24 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 
+## Sorting (15)
+
+- #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+- #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
+- #217 [Contains Duplicate](Easy/0217-contains-duplicate/) - Easy
+- #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
+- #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
+- #1288 [Remove Covered Intervals](Medium/1288-remove-covered-intervals/) - Medium
+- #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
+- #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
+- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
+- #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
+- #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
+- #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
+- #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
+
 ## Linked List (14)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
@@ -219,23 +239,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
-
-## Sorting (14)
-
-- #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
-- #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
-- #217 [Contains Duplicate](Easy/0217-contains-duplicate/) - Easy
-- #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
-- #268 [Missing Number](Easy/0268-missing-number/) - Easy
-- #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
-- #1288 [Remove Covered Intervals](Medium/1288-remove-covered-intervals/) - Medium
-- #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
-- #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
-- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
-- #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
-- #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
-- #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
-- #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 
 ## Recursion (10)
 
@@ -422,6 +425,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
 
+## Bubble Sort (1)
+
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+
 ## Bucket Sort (1)
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
@@ -469,6 +476,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Queue (1)
 
 - #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
+
+## Quicksort (1)
+
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 
 ## Radix Sort (1)
 

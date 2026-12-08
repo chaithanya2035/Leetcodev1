@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 76 | 77 |
-| Medium | 50 | 54 |
+| Medium | 51 | 55 |
 | Hard | 2 | 2 |
-| **Total** | **128** | **133** |
+| **Total** | **129** | **134** |
 
-128 problem(s), 128 solution file(s) in this repository.
+129 problem(s), 129 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-08).
 > 5 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-0
 
 | Language | Files |
 |----------|------:|
-| Python3 | 126 |
+| Python3 | 127 |
 | Java | 1 |
 | Python | 1 |
 
@@ -110,7 +110,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (50)</summary>
+<details><summary><b>Medium</b> (51)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -158,6 +158,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Python3 | [folder](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python3 | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
 | 2221 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | Python3 | [folder](Medium/2221-find-triangular-sum-of-an-array/) |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Python3 | [folder](Medium/2256-minimum-average-difference/) |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Python3 | [folder](Medium/2567-minimum-score-by-changing-two-elements/) |
 | 2938 | [Separate Black and White Balls](https://leetcode.com/problems/separate-black-and-white-balls/) | Python3 | [folder](Medium/2938-separate-black-and-white-balls/) |
 | 3612 | [Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | Python3 | [folder](Medium/3612-process-string-with-special-operations-i/) |

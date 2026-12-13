@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 77 | 79 |
+| Easy | 78 | 80 |
 | Medium | 52 | 59 |
 | Hard | 2 | 2 |
-| **Total** | **131** | **140** |
+| **Total** | **132** | **141** |
 
-131 problem(s), 131 solution file(s) in this repository.
+132 problem(s), 132 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-13).
 > 9 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 129 |
+| Python3 | 130 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (77)</summary>
+<details><summary><b>Easy</b> (78)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -72,6 +72,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Python3 | [folder](Easy/0643-maximum-average-subarray-i/) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Python3 | [folder](Easy/0682-baseball-game/) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Python3 | [folder](Easy/0704-binary-search/) |
+| 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python3 | [folder](Easy/0844-backspace-string-compare/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python3 | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Python3 | [folder](Easy/1189-maximum-number-of-balloons/) |
 | 1331 | [Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Python3 | [folder](Easy/1331-rank-transform-of-an-array/) |

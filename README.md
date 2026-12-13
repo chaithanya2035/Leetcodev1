@@ -6,20 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 76 | 78 |
-| Medium | 52 | 58 |
+| Easy | 77 | 79 |
+| Medium | 52 | 59 |
 | Hard | 2 | 2 |
-| **Total** | **130** | **138** |
+| **Total** | **131** | **140** |
 
-130 problem(s), 130 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-12).
-> 8 solved problem(s) are not in this repository yet.
+131 problem(s), 131 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-13).
+> 9 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 128 |
+| Python3 | 129 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (76)</summary>
+<details><summary><b>Easy</b> (77)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -79,6 +79,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | Python3 | [folder](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Python3 | [folder](Easy/1512-number-of-good-pairs/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python3 | [folder](Easy/1732-find-the-highest-altitude/) |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Python3 | [folder](Easy/1844-replace-all-digits-with-characters/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python3 | [folder](Easy/1929-concatenation-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python3 | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Python3 | [folder](Easy/1979-find-greatest-common-divisor-of-array/) |

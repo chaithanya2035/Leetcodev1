@@ -297,6 +297,16 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
+## Binary Tree (7)
+
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
+- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
+- #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
+
 ## Sliding Window (7)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -307,12 +317,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Binary Tree (6)
+## Tree (7)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
 - #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
 - #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
 - #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 
@@ -352,14 +363,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3789 [Minimum Cost to Acquire Required Items](Medium/3789-minimum-cost-to-acquire-required-items/) - Medium
 
-## Tree (6)
+## Breadth-First Search (5)
 
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
 - #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
 - #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
 - #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
-- #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 
 ## Number Theory (5)
 
@@ -369,12 +379,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2221 [Find Triangular Sum of an Array](Medium/2221-find-triangular-sum-of-an-array/) - Medium
 - #3658 [GCD of Odd and Even Sums](Easy/3658-gcd-of-odd-and-even-sums/) - Easy
 
-## Breadth-First Search (4)
+## Depth-First Search (4)
 
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
 - #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
-- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
 
 ## Divide and Conquer (4)
 
@@ -389,12 +399,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #202 [Happy Number](Easy/0202-happy-number/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-
-## Depth-First Search (3)
-
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
 
 ## Enumeration (3)
 

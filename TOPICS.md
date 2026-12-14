@@ -110,7 +110,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## String (26)
+## String (27)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -136,6 +136,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3110 [Score of a String](Easy/3110-score-of-a-string/) - Easy
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
@@ -325,6 +326,16 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 
+## Bit Manipulation (7)
+
+- #78 [Subsets](Medium/0078-subsets/) - Medium
+- #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
+- #136 [Single Number](Easy/0136-single-number/) - Easy
+- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
+- #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+
 ## Sliding Window (7)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -334,15 +345,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1343 [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) - Medium
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
-
-## Bit Manipulation (6)
-
-- #78 [Subsets](Medium/0078-subsets/) - Medium
-- #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
-- #136 [Single Number](Easy/0136-single-number/) - Easy
-- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
-- #268 [Missing Number](Easy/0268-missing-number/) - Easy
-- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
 ## Breadth-First Search (6)
 
@@ -410,6 +412,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #202 [Happy Number](Easy/0202-happy-number/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
+## Backtracking (3)
+
+- #78 [Subsets](Medium/0078-subsets/) - Medium
+- #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+
 ## Enumeration (3)
 
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
@@ -421,11 +429,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
 - #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
-
-## Backtracking (2)
-
-- #78 [Subsets](Medium/0078-subsets/) - Medium
-- #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
 
 ## Heap (Priority Queue) (2)
 

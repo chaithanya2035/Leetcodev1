@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (67)
+## Array (68)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -14,6 +14,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #34 [Find First and Last Position of Element in Sorted Array](Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) - Medium
 - #35 [Search Insert Position](Easy/0035-search-insert-position/) - Easy
 - #41 [First Missing Positive](Hard/0041-first-missing-positive/) - Hard
+- #46 [Permutations](Medium/0046-permutations/) - Medium
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
 - #66 [Plus One](Easy/0066-plus-one/) - Easy
@@ -382,6 +383,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3789 [Minimum Cost to Acquire Required Items](Medium/3789-minimum-cost-to-acquire-required-items/) - Medium
 
+## Backtracking (5)
+
+- #46 [Permutations](Medium/0046-permutations/) - Medium
+- #77 [Combinations](Medium/0077-combinations/) - Medium
+- #78 [Subsets](Medium/0078-subsets/) - Medium
+- #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+
 ## Depth-First Search (5)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -397,13 +406,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
 - #2221 [Find Triangular Sum of an Array](Medium/2221-find-triangular-sum-of-an-array/) - Medium
 - #3658 [GCD of Odd and Even Sums](Easy/3658-gcd-of-odd-and-even-sums/) - Easy
-
-## Backtracking (4)
-
-- #77 [Combinations](Medium/0077-combinations/) - Medium
-- #78 [Subsets](Medium/0078-subsets/) - Medium
-- #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
-- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 
 ## Divide and Conquer (4)
 

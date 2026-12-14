@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 80 | 82 |
-| Medium | 56 | 63 |
+| Medium | 57 | 64 |
 | Hard | 2 | 2 |
-| **Total** | **138** | **147** |
+| **Total** | **139** | **148** |
 
-138 problem(s), 138 solution file(s) in this repository.
+139 problem(s), 139 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-14).
 > 9 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 136 |
+| Python3 | 137 |
 | Java | 1 |
 | Python | 1 |
 
@@ -114,7 +114,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (56)</summary>
+<details><summary><b>Medium</b> (57)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -127,6 +127,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Python3 | [folder](Medium/0024-swap-nodes-in-pairs/) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Python3 | [folder](Medium/0033-search-in-rotated-sorted-array/) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Python3 | [folder](Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) |
+| 46 | [Permutations](https://leetcode.com/problems/permutations/) | Python3 | [folder](Medium/0046-permutations/) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Python | [folder](Medium/0049-group-anagrams/) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Python3 | [folder](Medium/0050-powx-n/) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Python3 | [folder](Medium/0053-maximum-subarray/) |

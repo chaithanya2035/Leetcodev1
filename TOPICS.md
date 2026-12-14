@@ -398,6 +398,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2221 [Find Triangular Sum of an Array](Medium/2221-find-triangular-sum-of-an-array/) - Medium
 - #3658 [GCD of Odd and Even Sums](Easy/3658-gcd-of-odd-and-even-sums/) - Easy
 
+## Backtracking (4)
+
+- #77 [Combinations](Medium/0077-combinations/) - Medium
+- #78 [Subsets](Medium/0078-subsets/) - Medium
+- #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+
 ## Divide and Conquer (4)
 
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -411,12 +418,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #202 [Happy Number](Easy/0202-happy-number/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-
-## Backtracking (3)
-
-- #78 [Subsets](Medium/0078-subsets/) - Medium
-- #90 [Subsets II](Medium/0090-subsets-ii/) - Medium
-- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 
 ## Enumeration (3)
 

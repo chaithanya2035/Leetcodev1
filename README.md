@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 80 | 82 |
-| Medium | 53 | 60 |
+| Medium | 54 | 61 |
 | Hard | 2 | 2 |
-| **Total** | **135** | **144** |
+| **Total** | **136** | **145** |
 
-135 problem(s), 135 solution file(s) in this repository.
+136 problem(s), 136 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-14).
 > 9 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 133 |
+| Python3 | 134 |
 | Java | 1 |
 | Python | 1 |
 
@@ -114,7 +114,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (53)</summary>
+<details><summary><b>Medium</b> (54)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -154,6 +154,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Python3 | [folder](Medium/0713-subarray-product-less-than-k/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python3 | [folder](Medium/0739-daily-temperatures/) |
+| 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Python3 | [folder](Medium/1094-car-pooling/) |
 | 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Python3 | [folder](Medium/1109-corporate-flight-bookings/) |
 | 1288 | [Remove Covered Intervals](https://leetcode.com/problems/remove-covered-intervals/) | Python3 | [folder](Medium/1288-remove-covered-intervals/) |
 | 1291 | [Sequential Digits](https://leetcode.com/problems/sequential-digits/) | Python3 | [folder](Medium/1291-sequential-digits/) |

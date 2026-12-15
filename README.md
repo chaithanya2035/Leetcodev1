@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 80 | 82 |
-| Medium | 58 | 65 |
+| Medium | 59 | 66 |
 | Hard | 2 | 2 |
-| **Total** | **140** | **149** |
+| **Total** | **141** | **150** |
 
-140 problem(s), 140 solution file(s) in this repository.
+141 problem(s), 141 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
 > 9 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 138 |
+| Python3 | 139 |
 | Java | 1 |
 | Python | 1 |
 
@@ -114,7 +114,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (58)</summary>
+<details><summary><b>Medium</b> (59)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -152,6 +152,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Python3 | [folder](Medium/0238-product-of-array-except-self/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python3 | [folder](Medium/0287-find-the-duplicate-number/) |
 | 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Python3 | [folder](Medium/0438-find-all-anagrams-in-a-string/) |
+| 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python3 | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Python3 | [folder](Medium/0453-minimum-moves-to-equal-array-elements/) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Python3 | [folder](Medium/0462-minimum-moves-to-equal-array-elements-ii/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |

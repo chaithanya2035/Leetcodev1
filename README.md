@@ -6,20 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 80 | 82 |
+| Easy | 81 | 84 |
 | Medium | 59 | 66 |
 | Hard | 2 | 2 |
-| **Total** | **141** | **150** |
+| **Total** | **142** | **152** |
 
-141 problem(s), 141 solution file(s) in this repository.
+142 problem(s), 142 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
-> 9 solved problem(s) are not in this repository yet.
+> 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 139 |
+| Python3 | 140 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (80)</summary>
+<details><summary><b>Easy</b> (81)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -73,6 +73,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Python3 | [folder](Easy/0509-fibonacci-number/) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Python3 | [folder](Easy/0643-maximum-average-subarray-i/) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Python3 | [folder](Easy/0682-baseball-game/) |
+| 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Python3 | [folder](Easy/0700-search-in-a-binary-search-tree/) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Python3 | [folder](Easy/0704-binary-search/) |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python3 | [folder](Easy/0844-backspace-string-compare/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python3 | [folder](Easy/0876-middle-of-the-linked-list/) |

@@ -111,7 +111,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## String (28)
+## String (29)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -125,6 +125,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #344 [Reverse String](Easy/0344-reverse-string/) - Easy
 - #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
 - #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #504 [Base 7](Easy/0504-base-7/) - Easy
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
@@ -142,7 +143,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
-## Hash Table (25)
+## Hash Table (26)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -157,6 +158,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
 - #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
 - #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
 - #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
@@ -198,7 +200,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
-## Sorting (17)
+## Sorting (18)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -207,6 +209,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #217 [Contains Duplicate](Easy/0217-contains-duplicate/) - Easy
 - #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
 - #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
 - #1288 [Remove Covered Intervals](Medium/1288-remove-covered-intervals/) - Medium
@@ -350,6 +353,16 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 
+## Counting (7)
+
+- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
+- #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
+- #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
+- #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
+- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+
 ## Breadth-First Search (6)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -358,15 +371,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
 - #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
 - #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
-
-## Counting (6)
-
-- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
-- #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
-- #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
-- #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
-- #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
-- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
 ## Dynamic Programming (6)
 
@@ -430,16 +434,22 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1291 [Sequential Digits](Medium/1291-sequential-digits/) - Medium
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
 
+## Heap (Priority Queue) (3)
+
+- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
+
 ## Monotonic Stack (3)
 
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
 - #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
 
-## Heap (Priority Queue) (2)
+## Bucket Sort (2)
 
-- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
-- #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
+- #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 
 ## Memoization (2)
 
@@ -466,10 +476,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Bubble Sort (1)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
-
-## Bucket Sort (1)
-
-- #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 
 ## Combinatorics (1)
 

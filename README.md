@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 85 | 88 |
+| Easy | 86 | 89 |
 | Medium | 59 | 66 |
 | Hard | 2 | 2 |
-| **Total** | **146** | **156** |
+| **Total** | **147** | **157** |
 
-146 problem(s), 146 solution file(s) in this repository.
+147 problem(s), 147 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 144 |
+| Python3 | 145 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (85)</summary>
+<details><summary><b>Easy</b> (86)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -68,6 +68,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Python3 | [folder](Easy/0344-reverse-string/) |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Python3 | [folder](Easy/0367-valid-perfect-square/) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Python3 | [folder](Easy/0387-first-unique-character-in-a-string/) |
+| 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | Python3 | [folder](Easy/0404-sum-of-left-leaves/) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Python3 | [folder](Easy/0485-max-consecutive-ones/) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Python3 | [folder](Easy/0496-next-greater-element-i/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python3 | [folder](Easy/0504-base-7/) |

@@ -111,7 +111,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## String (30)
+## String (31)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -131,6 +131,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
 - #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
+- #1392 [Longest Happy Prefix](Hard/1392-longest-happy-prefix/) - Hard
 - #1844 [Replace All Digits with Characters](Easy/1844-replace-all-digits-with-characters/) - Easy
 - #1967 [Number of Strings That Appear as Substrings in Word](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) - Easy
 - #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
@@ -489,6 +490,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 
+## Knuth–Morris–Pratt Algorithm (2)
+
+- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #1392 [Longest Happy Prefix](Hard/1392-longest-happy-prefix/) - Hard
+
 ## Memoization (2)
 
 - #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
@@ -498,6 +504,16 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+
+## String Matching (2)
+
+- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #1392 [Longest Happy Prefix](Hard/1392-longest-happy-prefix/) - Hard
+
+## Z Algorithm (2)
+
+- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #1392 [Longest Happy Prefix](Hard/1392-longest-happy-prefix/) - Hard
 
 ## Boyer–Moore String-Search Algorithm (1)
 
@@ -527,9 +543,9 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
 
-## Knuth–Morris–Pratt Algorithm (1)
+## Hash Function (1)
 
-- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #1392 [Longest Happy Prefix](Hard/1392-longest-happy-prefix/) - Hard
 
 ## Manacher (1)
 
@@ -567,6 +583,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 
+## Rolling Hash (1)
+
+- #1392 [Longest Happy Prefix](Hard/1392-longest-happy-prefix/) - Hard
+
 ## Segment Tree (1)
 
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
@@ -575,14 +595,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
 
-## String Matching (1)
-
-- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
-
 ## Trie (1)
 
 - #14 [Longest Common Prefix](Easy/0014-longest-common-prefix/) - Easy
-
-## Z Algorithm (1)
-
-- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy

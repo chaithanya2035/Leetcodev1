@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 86 | 89 |
-| Medium | 61 | 68 |
+| Medium | 62 | 69 |
 | Hard | 2 | 2 |
-| **Total** | **149** | **159** |
+| **Total** | **150** | **160** |
 
-149 problem(s), 149 solution file(s) in this repository.
+150 problem(s), 150 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 147 |
+| Python3 | 148 |
 | Java | 1 |
 | Python | 1 |
 
@@ -120,7 +120,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (61)</summary>
+<details><summary><b>Medium</b> (62)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -163,6 +163,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python3 | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Python3 | [folder](Medium/0453-minimum-moves-to-equal-array-elements/) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Python3 | [folder](Medium/0462-minimum-moves-to-equal-array-elements-ii/) |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Python3 | [folder](Medium/0647-palindromic-substrings/) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Python3 | [folder](Medium/0713-subarray-product-less-than-k/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python3 | [folder](Medium/0739-daily-temperatures/) |

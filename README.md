@@ -8,10 +8,10 @@
 |------------|-----------------:|--------------------:|
 | Easy | 86 | 89 |
 | Medium | 62 | 69 |
-| Hard | 2 | 2 |
-| **Total** | **150** | **160** |
+| Hard | 3 | 3 |
+| **Total** | **151** | **161** |
 
-150 problem(s), 150 solution file(s) in this repository.
+151 problem(s), 151 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 148 |
+| Python3 | 149 |
 | Java | 1 |
 | Python | 1 |
 
@@ -189,11 +189,12 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-### Hard (2)
+### Hard (3)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Python3 | [folder](Hard/0004-median-of-two-sorted-arrays/) |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Python3 | [folder](Hard/0041-first-missing-positive/) |
+| 1392 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | Python3 | [folder](Hard/1392-longest-happy-prefix/) |
 
 <!-- LEETCODE-SYNC-END -->

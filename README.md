@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 86 | 89 |
-| Medium | 59 | 66 |
+| Medium | 60 | 67 |
 | Hard | 2 | 2 |
-| **Total** | **147** | **157** |
+| **Total** | **148** | **158** |
 
-147 problem(s), 147 solution file(s) in this repository.
+148 problem(s), 148 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 145 |
+| Python3 | 146 |
 | Java | 1 |
 | Python | 1 |
 
@@ -120,7 +120,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (59)</summary>
+<details><summary><b>Medium</b> (60)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -143,6 +143,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 81 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | Python3 | [folder](Medium/0081-search-in-rotated-sorted-array-ii/) |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Python3 | [folder](Medium/0082-remove-duplicates-from-sorted-list-ii/) |
 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Python3 | [folder](Medium/0090-subsets-ii/) |
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Python3 | [folder](Medium/0098-validate-binary-search-tree/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python3 | [folder](Medium/0102-binary-tree-level-order-traversal/) |
 | 107 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Python3 | [folder](Medium/0107-binary-tree-level-order-traversal-ii/) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Python3 | [folder](Medium/0142-linked-list-cycle-ii/) |

@@ -545,6 +545,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
 
+## Graph Theory (1)
+
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+
 ## Greatest Common Divisor (1)
 
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy

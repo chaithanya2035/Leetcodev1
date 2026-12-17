@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 87 | 90 |
+| Easy | 88 | 91 |
 | Medium | 65 | 72 |
 | Hard | 3 | 3 |
-| **Total** | **155** | **165** |
+| **Total** | **156** | **166** |
 
-155 problem(s), 155 solution file(s) in this repository.
+156 problem(s), 156 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-17).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 153 |
+| Python3 | 154 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (87)</summary>
+<details><summary><b>Easy</b> (88)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -82,6 +82,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python3 | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/) | Python3 | [folder](Easy/0938-range-sum-of-bst/) |
 | 965 | [Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/) | Python3 | [folder](Easy/0965-univalued-binary-tree/) |
+| 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Python3 | [folder](Easy/0997-find-the-town-judge/) |
 | 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Python3 | [folder](Easy/1189-maximum-number-of-balloons/) |
 | 1331 | [Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Python3 | [folder](Easy/1331-rank-transform-of-an-array/) |
 | 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Python3 | [folder](Easy/1385-find-the-distance-value-between-two-arrays/) |

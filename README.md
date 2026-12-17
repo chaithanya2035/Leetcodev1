@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 86 | 89 |
+| Easy | 87 | 90 |
 | Medium | 65 | 72 |
 | Hard | 3 | 3 |
-| **Total** | **154** | **164** |
+| **Total** | **155** | **165** |
 
-154 problem(s), 154 solution file(s) in this repository.
+155 problem(s), 155 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-17).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 152 |
+| Python3 | 153 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (86)</summary>
+<details><summary><b>Easy</b> (87)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -88,6 +88,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1475 | [Final Prices With a Special Discount in a Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | Python3 | [folder](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Python3 | [folder](Easy/1512-number-of-good-pairs/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python3 | [folder](Easy/1732-find-the-highest-altitude/) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Python3 | [folder](Easy/1791-find-center-of-star-graph/) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Python3 | [folder](Easy/1844-replace-all-digits-with-characters/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python3 | [folder](Easy/1929-concatenation-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python3 | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |

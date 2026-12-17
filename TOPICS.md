@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (68)
+## Array (69)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -43,6 +43,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #704 [Binary Search](Easy/0704-binary-search/) - Easy
 - #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
 - #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
 - #1109 [Corporate Flight Bookings](Medium/1109-corporate-flight-bookings/) - Medium
 - #1288 [Remove Covered Intervals](Medium/1288-remove-covered-intervals/) - Medium
@@ -178,7 +179,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
-## Hash Table (26)
+## Hash Table (27)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -195,6 +196,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
 - #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
@@ -496,6 +498,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 
+## Graph Theory (2)
+
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+
 ## Knuth–Morris–Pratt Algorithm (2)
 
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
@@ -544,10 +551,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Euclidean Algorithm (1)
 
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
-
-## Graph Theory (1)
-
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
 
 ## Greatest Common Divisor (1)
 

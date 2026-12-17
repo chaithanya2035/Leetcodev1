@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 89 | 92 |
+| Easy | 90 | 93 |
 | Medium | 65 | 72 |
 | Hard | 3 | 3 |
-| **Total** | **157** | **167** |
+| **Total** | **158** | **168** |
 
-157 problem(s), 157 solution file(s) in this repository.
+158 problem(s), 158 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-17).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 155 |
+| Python3 | 156 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (89)</summary>
+<details><summary><b>Easy</b> (90)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -94,6 +94,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Python3 | [folder](Easy/1844-replace-all-digits-with-characters/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python3 | [folder](Easy/1929-concatenation-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python3 | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Python3 | [folder](Easy/1971-find-if-path-exists-in-graph/) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Python3 | [folder](Easy/1979-find-greatest-common-divisor-of-array/) |
 | 1991 | [Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | Python3 | [folder](Easy/1991-find-the-middle-index-in-array/) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python3 | [folder](Easy/2089-find-target-indices-after-sorting-array/) |

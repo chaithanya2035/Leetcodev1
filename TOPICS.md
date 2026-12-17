@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (70)
+## Array (71)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -55,6 +55,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
 - #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
 - #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
+- #1749 [Maximum Absolute Sum of Any Subarray](Medium/1749-maximum-absolute-sum-of-any-subarray/) - Medium
 - #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
 - #1929 [Concatenation of Array](Easy/1929-concatenation-of-array/) - Easy
 - #1967 [Number of Strings That Appear as Substrings in Word](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) - Easy
@@ -392,6 +393,17 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #326 [Power of Three](Easy/0326-power-of-three/) - Easy
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
+## Dynamic Programming (8)
+
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
+- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
+- #1749 [Maximum Absolute Sum of Any Subarray](Medium/1749-maximum-absolute-sum-of-any-subarray/) - Medium
+- #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
+
 ## Sliding Window (8)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -422,16 +434,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
 - #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
-
-## Dynamic Programming (7)
-
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
-- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
-- #121 [Best Time to Buy and Sell Stock](Easy/0121-best-time-to-buy-and-sell-stock/) - Easy
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
-- #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
 
 ## Greedy (6)
 

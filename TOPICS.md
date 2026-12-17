@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (71)
+## Array (72)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -43,6 +43,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #704 [Binary Search](Easy/0704-binary-search/) - Easy
 - #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
 - #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
 - #1109 [Corporate Flight Bookings](Medium/1109-corporate-flight-bookings/) - Medium
@@ -151,6 +152,38 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
+## Two Pointers (29)
+
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
+- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
+- #26 [Remove Duplicates from Sorted Array](Easy/0026-remove-duplicates-from-sorted-array/) - Easy
+- #27 [Remove Element](Easy/0027-remove-element/) - Easy
+- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+- #82 [Remove Duplicates from Sorted List II](Medium/0082-remove-duplicates-from-sorted-list-ii/) - Medium
+- #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
+- #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
+- #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #160 [Intersection of Two Linked Lists](Easy/0160-intersection-of-two-linked-lists/) - Easy
+- #165 [Compare Version Numbers](Medium/0165-compare-version-numbers/) - Medium
+- #167 [Two Sum II - Input Array Is Sorted](Medium/0167-two-sum-ii-input-array-is-sorted/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
+- #202 [Happy Number](Easy/0202-happy-number/) - Easy
+- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
+- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #344 [Reverse String](Easy/0344-reverse-string/) - Easy
+- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
+- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
+- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
+- #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
+- #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
+
 ## Hash Table (28)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
@@ -182,38 +215,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Two Pointers (28)
-
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
-- #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
-- #26 [Remove Duplicates from Sorted Array](Easy/0026-remove-duplicates-from-sorted-array/) - Easy
-- #27 [Remove Element](Easy/0027-remove-element/) - Easy
-- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
-- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
-- #82 [Remove Duplicates from Sorted List II](Medium/0082-remove-duplicates-from-sorted-list-ii/) - Medium
-- #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
-- #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
-- #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #160 [Intersection of Two Linked Lists](Easy/0160-intersection-of-two-linked-lists/) - Easy
-- #165 [Compare Version Numbers](Medium/0165-compare-version-numbers/) - Medium
-- #167 [Two Sum II - Input Array Is Sorted](Medium/0167-two-sum-ii-input-array-is-sorted/) - Medium
-- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
-- #202 [Happy Number](Easy/0202-happy-number/) - Easy
-- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
-- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-- #344 [Reverse String](Easy/0344-reverse-string/) - Easy
-- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
-- #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
-- #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
-- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
-- #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
-- #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
-
-## Sorting (18)
+## Sorting (19)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -224,6 +226,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
 - #1288 [Remove Covered Intervals](Medium/1288-remove-covered-intervals/) - Medium
 - #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
@@ -435,9 +438,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Greedy (6)
+## Greedy (7)
 
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
 - #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
 - #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
@@ -615,6 +619,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Sieve Theory (1)
 
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
+
+## Timsort (1)
+
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
 ## Trie (1)
 

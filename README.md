@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 86 | 89 |
-| Medium | 62 | 69 |
+| Medium | 63 | 70 |
 | Hard | 3 | 3 |
-| **Total** | **151** | **161** |
+| **Total** | **152** | **162** |
 
-151 problem(s), 151 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
+152 problem(s), 152 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-17).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 149 |
+| Python3 | 150 |
 | Java | 1 |
 | Python | 1 |
 
@@ -120,7 +120,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (62)</summary>
+<details><summary><b>Medium</b> (63)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -128,6 +128,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Python3 | [folder](Medium/0003-longest-substring-without-repeating-characters/) |
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Python3 | [folder](Medium/0005-longest-palindromic-substring/) |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Python3 | [folder](Medium/0007-reverse-integer/) |
+| 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Python3 | [folder](Medium/0008-string-to-integer-atoi/) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Python3 | [folder](Medium/0011-container-with-most-water/) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Python3 | [folder](Medium/0019-remove-nth-node-from-end-of-list/) |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Python3 | [folder](Medium/0024-swap-nodes-in-pairs/) |

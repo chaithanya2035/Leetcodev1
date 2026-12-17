@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 86 | 89 |
-| Medium | 63 | 70 |
+| Medium | 64 | 71 |
 | Hard | 3 | 3 |
-| **Total** | **152** | **162** |
+| **Total** | **153** | **163** |
 
-152 problem(s), 152 solution file(s) in this repository.
+153 problem(s), 153 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-17).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 150 |
+| Python3 | 151 |
 | Java | 1 |
 | Python | 1 |
 
@@ -120,7 +120,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (63)</summary>
+<details><summary><b>Medium</b> (64)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -151,6 +151,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python3 | [folder](Medium/0143-reorder-list/) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Python3 | [folder](Medium/0155-min-stack/) |
 | 164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Python3 | [folder](Medium/0164-maximum-gap/) |
+| 165 | [Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | Python3 | [folder](Medium/0165-compare-version-numbers/) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Python3 | [folder](Medium/0167-two-sum-ii-input-array-is-sorted/) |
 | 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Python3 | [folder](Medium/0172-factorial-trailing-zeroes/) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python3 | [folder](Medium/0189-rotate-array/) |

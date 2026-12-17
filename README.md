@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 90 | 93 |
-| Medium | 67 | 74 |
+| Medium | 68 | 75 |
 | Hard | 3 | 3 |
-| **Total** | **160** | **170** |
+| **Total** | **161** | **171** |
 
-160 problem(s), 160 solution file(s) in this repository.
+161 problem(s), 161 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-17).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 158 |
+| Python3 | 159 |
 | Java | 1 |
 | Python | 1 |
 
@@ -124,7 +124,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (67)</summary>
+<details><summary><b>Medium</b> (68)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -186,6 +186,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Python3 | [folder](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Python3 | [folder](Medium/2095-delete-the-middle-node-of-a-linked-list/) |
 | 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Python3 | [folder](Medium/2130-maximum-twin-sum-of-a-linked-list/) |
+| 2161 | [Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | Python3 | [folder](Medium/2161-partition-array-according-to-given-pivot/) |
 | 2221 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | Python3 | [folder](Medium/2221-find-triangular-sum-of-an-array/) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Python3 | [folder](Medium/2256-minimum-average-difference/) |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Python3 | [folder](Medium/2567-minimum-score-by-changing-two-elements/) |

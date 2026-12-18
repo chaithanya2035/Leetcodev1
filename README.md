@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 91 | 94 |
-| Medium | 69 | 76 |
+| Medium | 70 | 77 |
 | Hard | 3 | 3 |
-| **Total** | **163** | **173** |
+| **Total** | **164** | **174** |
 
-163 problem(s), 163 solution file(s) in this repository.
+164 problem(s), 164 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 161 |
+| Python3 | 162 |
 | Java | 1 |
 | Python | 1 |
 
@@ -125,7 +125,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (69)</summary>
+<details><summary><b>Medium</b> (70)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -183,6 +183,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Python3 | [folder](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) |
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Python3 | [folder](Medium/1358-number-of-substrings-containing-all-three-characters/) |
 | 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Python3 | [folder](Medium/1441-build-an-array-with-stack-operations/) |
+| 1557 | [Minimum Number of Vertices to Reach All Nodes](https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/) | Python3 | [folder](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) |
 | 1749 | [Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/) | Python3 | [folder](Medium/1749-maximum-absolute-sum-of-any-subarray/) |
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Python3 | [folder](Medium/1846-maximum-element-after-decreasing-and-rearranging/) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Python3 | [folder](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |

@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 90 | 93 |
+| Easy | 91 | 94 |
 | Medium | 69 | 76 |
 | Hard | 3 | 3 |
-| **Total** | **162** | **172** |
+| **Total** | **163** | **173** |
 
-162 problem(s), 162 solution file(s) in this repository.
+163 problem(s), 163 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 160 |
+| Python3 | 161 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (90)</summary>
+<details><summary><b>Easy</b> (91)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -105,6 +105,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2287 | [Rearrange Characters to Make Target String](https://leetcode.com/problems/rearrange-characters-to-make-target-string/) | Python3 | [folder](Easy/2287-rearrange-characters-to-make-target-string/) |
 | 2404 | [Most Frequent Even Element](https://leetcode.com/problems/most-frequent-even-element/) | Python3 | [folder](Easy/2404-most-frequent-even-element/) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Python3 | [folder](Easy/2520-count-the-digits-that-divide-a-number/) |
+| 2923 | [Find Champion I](https://leetcode.com/problems/find-champion-i/) | Python3 | [folder](Easy/2923-find-champion-i/) |
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Python3 | [folder](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) |
 | 3069 | [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | Python3 | [folder](Easy/3069-distribute-elements-into-two-arrays-i/) |
 | 3110 | [Score of a String](https://leetcode.com/problems/score-of-a-string/) | Python3 | [folder](Easy/3110-score-of-a-string/) |

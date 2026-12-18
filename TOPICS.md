@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (73)
+## Array (74)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -68,6 +68,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2256 [Minimum Average Difference](Medium/2256-minimum-average-difference/) - Medium
 - #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
 - #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
+- #2923 [Find Champion I](Easy/2923-find-champion-i/) - Easy
 - #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
@@ -581,6 +582,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Manacher (1)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+
+## Matrix (1)
+
+- #2923 [Find Champion I](Easy/2923-find-champion-i/) - Easy
 
 ## Merge Sort (1)
 

@@ -313,7 +313,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
-## Depth-First Search (13)
+## Depth-First Search (14)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #98 [Validate Binary Search Tree](Medium/0098-validate-binary-search-tree/) - Medium
@@ -325,7 +325,23 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #230 [Kth Smallest Element in a BST](Medium/0230-kth-smallest-element-in-a-bst/) - Medium
 - #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
 - #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
 - #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
+- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
+## Breadth-First Search (12)
+
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
+- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
+- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
+- #112 [Path Sum](Easy/0112-path-sum/) - Easy
+- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
+- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
@@ -358,20 +374,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
 - #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
-
-## Breadth-First Search (11)
-
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
-- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
-- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
-- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
-- #112 [Path Sum](Easy/0112-path-sum/) - Easy
-- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
-- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
-- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Prefix Sum (10)
 
@@ -489,17 +491,18 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #202 [Happy Number](Easy/0202-happy-number/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
+## Graph Theory (4)
+
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Enumeration (3)
 
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
 - #1291 [Sequential Digits](Medium/1291-sequential-digits/) - Medium
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
-
-## Graph Theory (3)
-
-- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Heap (Priority Queue) (3)
 

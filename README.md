@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
-| Medium | 71 | 78 |
+| Medium | 72 | 79 |
 | Hard | 3 | 3 |
-| **Total** | **166** | **176** |
+| **Total** | **167** | **177** |
 
-166 problem(s), 166 solution file(s) in this repository.
+167 problem(s), 167 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 164 |
+| Python3 | 165 |
 | Java | 1 |
 | Python | 1 |
 
@@ -126,7 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (71)</summary>
+<details><summary><b>Medium</b> (72)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -144,6 +144,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Python | [folder](Medium/0049-group-anagrams/) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Python3 | [folder](Medium/0050-powx-n/) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Python3 | [folder](Medium/0053-maximum-subarray/) |
+| 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Python3 | [folder](Medium/0061-rotate-list/) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python3 | [folder](Medium/0075-sort-colors/) |
 | 77 | [Combinations](https://leetcode.com/problems/combinations/) | Python3 | [folder](Medium/0077-combinations/) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Python3 | [folder](Medium/0078-subsets/) |

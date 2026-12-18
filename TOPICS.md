@@ -470,6 +470,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
 - #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
 
+## Graph Theory (5)
+
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
+- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Number Theory (5)
 
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
@@ -491,13 +499,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #202 [Happy Number](Easy/0202-happy-number/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-
-## Graph Theory (4)
-
-- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
-- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Enumeration (3)
 
@@ -566,6 +567,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Design (1)
 
 - #155 [Min Stack](Medium/0155-min-stack/) - Medium
+
+## Directed Acyclic Graph (1)
+
+- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
 
 ## Euclidean Algorithm (1)
 

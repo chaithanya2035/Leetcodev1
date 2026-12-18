@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 91 | 94 |
+| Easy | 92 | 95 |
 | Medium | 70 | 77 |
 | Hard | 3 | 3 |
-| **Total** | **164** | **174** |
+| **Total** | **165** | **175** |
 
-164 problem(s), 164 solution file(s) in this repository.
+165 problem(s), 165 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-1
 
 | Language | Files |
 |----------|------:|
-| Python3 | 162 |
+| Python3 | 163 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (91)</summary>
+<details><summary><b>Easy</b> (92)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -73,6 +73,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Python3 | [folder](Easy/0496-next-greater-element-i/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python3 | [folder](Easy/0504-base-7/) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Python3 | [folder](Easy/0509-fibonacci-number/) |
+| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Python3 | [folder](Easy/0543-diameter-of-binary-tree/) |
 | 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees/) | Python3 | [folder](Easy/0617-merge-two-binary-trees/) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Python3 | [folder](Easy/0643-maximum-average-subarray-i/) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Python3 | [folder](Easy/0682-baseball-game/) |

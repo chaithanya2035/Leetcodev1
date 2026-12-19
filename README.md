@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
-| Medium | 72 | 79 |
+| Medium | 73 | 80 |
 | Hard | 3 | 3 |
-| **Total** | **167** | **177** |
+| **Total** | **168** | **178** |
 
-167 problem(s), 167 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
+168 problem(s), 168 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-19).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 165 |
+| Python3 | 166 |
 | Java | 1 |
 | Python | 1 |
 
@@ -126,7 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (72)</summary>
+<details><summary><b>Medium</b> (73)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -150,6 +150,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Python3 | [folder](Medium/0078-subsets/) |
 | 81 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | Python3 | [folder](Medium/0081-search-in-rotated-sorted-array-ii/) |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Python3 | [folder](Medium/0082-remove-duplicates-from-sorted-list-ii/) |
+| 86 | [Partition List](https://leetcode.com/problems/partition-list/) | Python3 | [folder](Medium/0086-partition-list/) |
 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Python3 | [folder](Medium/0090-subsets-ii/) |
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python3 | [folder](Medium/0092-reverse-linked-list-ii/) |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Python3 | [folder](Medium/0098-validate-binary-search-tree/) |

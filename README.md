@@ -8,18 +8,18 @@
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
 | Medium | 73 | 80 |
-| Hard | 3 | 3 |
-| **Total** | **168** | **178** |
+| Hard | 4 | 4 |
+| **Total** | **169** | **179** |
 
-168 problem(s), 168 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-19).
+169 problem(s), 169 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-20).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 166 |
+| Python3 | 167 |
 | Java | 1 |
 | Python | 1 |
 
@@ -206,12 +206,13 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-### Hard (3)
+### Hard (4)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Python3 | [folder](Hard/0004-median-of-two-sorted-arrays/) |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Python3 | [folder](Hard/0041-first-missing-positive/) |
+| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Python3 | [folder](Hard/0084-largest-rectangle-in-histogram/) |
 | 1392 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | Python3 | [folder](Hard/1392-longest-happy-prefix/) |
 
 <!-- LEETCODE-SYNC-END -->

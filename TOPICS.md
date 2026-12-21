@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (78)
+## Array (79)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -17,6 +17,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #46 [Permutations](Medium/0046-permutations/) - Medium
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
+- #56 [Merge Intervals](Medium/0056-merge-intervals/) - Medium
 - #66 [Plus One](Easy/0066-plus-one/) - Easy
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #78 [Subsets](Medium/0078-subsets/) - Medium
@@ -228,9 +229,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Sorting (20)
+## Sorting (21)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
+- #56 [Merge Intervals](Medium/0056-merge-intervals/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
@@ -582,6 +584,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 
+## Quicksort (2)
+
+- #56 [Merge Intervals](Medium/0056-merge-intervals/) - Medium
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+
 ## String Matching (2)
 
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
@@ -664,10 +671,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Queue (1)
 
 - #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
-
-## Quicksort (1)
-
-- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
 
 ## Radix Sort (1)
 

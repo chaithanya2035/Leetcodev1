@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
-| Medium | 81 | 88 |
+| Medium | 82 | 89 |
 | Hard | 5 | 5 |
-| **Total** | **178** | **188** |
+| **Total** | **179** | **189** |
 
-178 problem(s), 178 solution file(s) in this repository.
+179 problem(s), 179 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 176 |
+| Python3 | 177 |
 | Java | 1 |
 | Python | 1 |
 
@@ -126,7 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (81)</summary>
+<details><summary><b>Medium</b> (82)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -174,6 +174,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Python3 | [folder](Medium/0230-kth-smallest-element-in-a-bst/) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Python3 | [folder](Medium/0238-product-of-array-except-self/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python3 | [folder](Medium/0287-find-the-duplicate-number/) |
+| 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Python3 | [folder](Medium/0328-odd-even-linked-list/) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Python3 | [folder](Medium/0347-top-k-frequent-elements/) |
 | 402 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | Python3 | [folder](Medium/0402-remove-k-digits/) |
 | 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Python3 | [folder](Medium/0438-find-all-anagrams-in-a-string/) |

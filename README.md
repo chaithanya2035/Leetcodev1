@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
-| Medium | 74 | 81 |
+| Medium | 75 | 82 |
 | Hard | 4 | 4 |
-| **Total** | **170** | **180** |
+| **Total** | **171** | **181** |
 
-170 problem(s), 170 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-20).
+171 problem(s), 171 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 168 |
+| Python3 | 169 |
 | Java | 1 |
 | Python | 1 |
 
@@ -126,7 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (74)</summary>
+<details><summary><b>Medium</b> (75)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -165,6 +165,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Python3 | [folder](Medium/0172-factorial-trailing-zeroes/) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python3 | [folder](Medium/0189-rotate-array/) |
 | 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Python3 | [folder](Medium/0204-count-primes/) |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Python3 | [folder](Medium/0207-course-schedule/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python3 | [folder](Medium/0215-kth-largest-element-in-an-array/) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Python3 | [folder](Medium/0230-kth-smallest-element-in-a-bst/) |

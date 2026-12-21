@@ -307,6 +307,25 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 
+## Depth-First Search (16)
+
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
+- #98 [Validate Binary Search Tree](Medium/0098-validate-binary-search-tree/) - Medium
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
+- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
+- #112 [Path Sum](Easy/0112-path-sum/) - Easy
+- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
+- #230 [Kth Smallest Element in a BST](Medium/0230-kth-smallest-element-in-a-bst/) - Medium
+- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
+- #543 [Diameter of Binary Tree](Easy/0543-diameter-of-binary-tree/) - Easy
+- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
+- #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
+- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Binary Search (15)
 
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -325,21 +344,19 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 
-## Depth-First Search (15)
+## Breadth-First Search (13)
 
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
-- #98 [Validate Binary Search Tree](Medium/0098-validate-binary-search-tree/) - Medium
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
 - #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
 - #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
+- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
 - #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
 - #112 [Path Sum](Easy/0112-path-sum/) - Easy
-- #230 [Kth Smallest Element in a BST](Medium/0230-kth-smallest-element-in-a-bst/) - Medium
+- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
 - #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
-- #543 [Diameter of Binary Tree](Easy/0543-diameter-of-binary-tree/) - Easy
 - #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
 - #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
-- #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
@@ -358,21 +375,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
 - #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
-
-## Breadth-First Search (12)
-
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
-- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
-- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
-- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
-- #112 [Path Sum](Easy/0112-path-sum/) - Easy
-- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
-- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
-- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
-- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Simulation (12)
 
@@ -468,6 +470,15 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3789 [Minimum Cost to Acquire Required Items](Medium/3789-minimum-cost-to-acquire-required-items/) - Medium
 
+## Graph Theory (6)
+
+- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
+- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
+- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+
 ## Backtracking (5)
 
 - #46 [Permutations](Medium/0046-permutations/) - Medium
@@ -491,14 +502,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
-
-## Graph Theory (5)
-
-- #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
-- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
-- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Number Theory (5)
 
@@ -540,6 +543,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
 - #1291 [Sequential Digits](Medium/1291-sequential-digits/) - Medium
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
+
+## Directed Acyclic Graph (2)
+
+- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
+- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
 
 ## Knuth–Morris–Pratt Algorithm (2)
 
@@ -590,10 +598,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Design (1)
 
 - #155 [Min Stack](Medium/0155-min-stack/) - Medium
-
-## Directed Acyclic Graph (1)
-
-- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
 
 ## DP on Trees (1)
 
@@ -666,6 +670,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Timsort (1)
 
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+
+## Topological Sort (1)
+
+- #207 [Course Schedule](Medium/0207-course-schedule/) - Medium
 
 ## Trie (1)
 

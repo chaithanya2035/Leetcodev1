@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
-| Medium | 75 | 82 |
+| Medium | 76 | 83 |
 | Hard | 4 | 4 |
-| **Total** | **171** | **181** |
+| **Total** | **172** | **182** |
 
-171 problem(s), 171 solution file(s) in this repository.
+172 problem(s), 172 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 169 |
+| Python3 | 170 |
 | Java | 1 |
 | Python | 1 |
 
@@ -126,7 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (75)</summary>
+<details><summary><b>Medium</b> (76)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -158,6 +158,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 107 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Python3 | [folder](Medium/0107-binary-tree-level-order-traversal-ii/) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Python3 | [folder](Medium/0142-linked-list-cycle-ii/) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Python3 | [folder](Medium/0143-reorder-list/) |
+| 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Python3 | [folder](Medium/0150-evaluate-reverse-polish-notation/) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Python3 | [folder](Medium/0155-min-stack/) |
 | 164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Python3 | [folder](Medium/0164-maximum-gap/) |
 | 165 | [Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | Python3 | [folder](Medium/0165-compare-version-numbers/) |

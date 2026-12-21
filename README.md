@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
-| Medium | 78 | 85 |
+| Medium | 79 | 86 |
 | Hard | 4 | 4 |
-| **Total** | **174** | **184** |
+| **Total** | **175** | **185** |
 
-174 problem(s), 174 solution file(s) in this repository.
+175 problem(s), 175 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 172 |
+| Python3 | 173 |
 | Java | 1 |
 | Python | 1 |
 
@@ -126,7 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (78)</summary>
+<details><summary><b>Medium</b> (79)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -201,6 +201,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 2161 | [Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | Python3 | [folder](Medium/2161-partition-array-according-to-given-pivot/) |
 | 2221 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | Python3 | [folder](Medium/2221-find-triangular-sum-of-an-array/) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Python3 | [folder](Medium/2256-minimum-average-difference/) |
+| 2381 | [Shifting Letters II](https://leetcode.com/problems/shifting-letters-ii/) | Python3 | [folder](Medium/2381-shifting-letters-ii/) |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Python3 | [folder](Medium/2567-minimum-score-by-changing-two-elements/) |
 | 2938 | [Separate Black and White Balls](https://leetcode.com/problems/separate-black-and-white-balls/) | Python3 | [folder](Medium/2938-separate-black-and-white-balls/) |
 | 3211 | [Generate Binary Strings Without Adjacent Zeros](https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/) | Python3 | [folder](Medium/3211-generate-binary-strings-without-adjacent-zeros/) |

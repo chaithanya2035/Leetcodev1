@@ -254,12 +254,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 
-## Linked List (18)
+## Linked List (19)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #19 [Remove Nth Node From End of List](Medium/0019-remove-nth-node-from-end-of-list/) - Medium
 - #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
 - #24 [Swap Nodes in Pairs](Medium/0024-swap-nodes-in-pairs/) - Medium
+- #25 [Reverse Nodes in k-Group](Hard/0025-reverse-nodes-in-k-group/) - Hard
 - #61 [Rotate List](Medium/0061-rotate-list/) - Medium
 - #82 [Remove Duplicates from Sorted List II](Medium/0082-remove-duplicates-from-sorted-list-ii/) - Medium
 - #83 [Remove Duplicates from Sorted List](Easy/0083-remove-duplicates-from-sorted-list/) - Easy
@@ -417,11 +418,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Recursion (10)
+## Recursion (11)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
 - #24 [Swap Nodes in Pairs](Medium/0024-swap-nodes-in-pairs/) - Medium
+- #25 [Reverse Nodes in k-Group](Hard/0025-reverse-nodes-in-k-group/) - Hard
 - #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #203 [Remove Linked List Elements](Easy/0203-remove-linked-list-elements/) - Easy

@@ -121,7 +121,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## String (34)
+## String (35)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -136,6 +136,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
 - #344 [Reverse String](Easy/0344-reverse-string/) - Easy
 - #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
 - #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #504 [Base 7](Easy/0504-base-7/) - Easy
@@ -347,6 +348,24 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 
+## Stack (15)
+
+- #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
+- #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
+- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
+- #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
+- #155 [Min Stack](Medium/0155-min-stack/) - Medium
+- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
+- #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
+- #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
+- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
+
 ## Breadth-First Search (14)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -363,23 +382,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #841 [Keys and Rooms](Medium/0841-keys-and-rooms/) - Medium
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
-
-## Stack (14)
-
-- #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
-- #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
-- #143 [Reorder List](Medium/0143-reorder-list/) - Medium
-- #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
-- #155 [Min Stack](Medium/0155-min-stack/) - Medium
-- #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
-- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
-- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
-- #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
-- #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
-- #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
 ## Simulation (12)
 
@@ -444,6 +446,17 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1749 [Maximum Absolute Sum of Any Subarray](Medium/1749-maximum-absolute-sum-of-any-subarray/) - Medium
 - #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
 
+## Greedy (8)
+
+- #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
+- #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
+- #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
+- #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
+- #3789 [Minimum Cost to Acquire Required Items](Medium/3789-minimum-cost-to-acquire-required-items/) - Medium
+
 ## Sliding Window (8)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -475,16 +488,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
-## Greedy (7)
-
-- #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
-- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
-- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
-- #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
-- #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
-- #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
-- #3789 [Minimum Cost to Acquire Required Items](Medium/3789-minimum-cost-to-acquire-required-items/) - Medium
-
 ## Backtracking (5)
 
 - #46 [Permutations](Medium/0046-permutations/) - Medium
@@ -509,6 +512,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
+## Monotonic Stack (5)
+
+- #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
+- #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
+
 ## Number Theory (5)
 
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
@@ -530,13 +541,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
-
-## Monotonic Stack (4)
-
-- #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
-- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
-- #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
-- #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
 
 ## Bucket Sort (3)
 

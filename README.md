@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
-| Medium | 76 | 83 |
+| Medium | 77 | 84 |
 | Hard | 4 | 4 |
-| **Total** | **172** | **182** |
+| **Total** | **173** | **183** |
 
-172 problem(s), 172 solution file(s) in this repository.
+173 problem(s), 173 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 170 |
+| Python3 | 171 |
 | Java | 1 |
 | Python | 1 |
 
@@ -126,7 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (76)</summary>
+<details><summary><b>Medium</b> (77)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -181,6 +181,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Python3 | [folder](Medium/0701-insert-into-a-binary-search-tree/) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Python3 | [folder](Medium/0713-subarray-product-less-than-k/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python3 | [folder](Medium/0739-daily-temperatures/) |
+| 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Python3 | [folder](Medium/0802-find-eventual-safe-states/) |
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Python3 | [folder](Medium/0841-keys-and-rooms/) |
 | 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Python3 | [folder](Medium/0881-boats-to-save-people/) |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Python3 | [folder](Medium/1094-car-pooling/) |

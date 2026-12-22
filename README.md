@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
-| Medium | 82 | 89 |
+| Medium | 83 | 90 |
 | Hard | 5 | 5 |
-| **Total** | **179** | **189** |
+| **Total** | **180** | **190** |
 
-179 problem(s), 179 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
+180 problem(s), 180 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-22).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 177 |
+| Python3 | 178 |
 | Java | 1 |
 | Python | 1 |
 
@@ -126,7 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (82)</summary>
+<details><summary><b>Medium</b> (83)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -167,6 +167,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Python3 | [folder](Medium/0167-two-sum-ii-input-array-is-sorted/) |
 | 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Python3 | [folder](Medium/0172-factorial-trailing-zeroes/) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python3 | [folder](Medium/0189-rotate-array/) |
+| 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Python3 | [folder](Medium/0199-binary-tree-right-side-view/) |
 | 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Python3 | [folder](Medium/0204-count-primes/) |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Python3 | [folder](Medium/0207-course-schedule/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python3 | [folder](Medium/0209-minimum-size-subarray-sum/) |

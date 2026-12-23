@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 92 | 95 |
+| Easy | 93 | 96 |
 | Medium | 83 | 90 |
 | Hard | 6 | 6 |
-| **Total** | **181** | **191** |
+| **Total** | **182** | **192** |
 
-181 problem(s), 181 solution file(s) in this repository.
+182 problem(s), 182 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-23).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 179 |
+| Python3 | 180 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (92)</summary>
+<details><summary><b>Easy</b> (93)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -98,6 +98,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Python3 | [folder](Easy/1971-find-if-path-exists-in-graph/) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Python3 | [folder](Easy/1979-find-greatest-common-divisor-of-array/) |
 | 1991 | [Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | Python3 | [folder](Easy/1991-find-the-middle-index-in-array/) |
+| 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python3 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python3 | [folder](Easy/2089-find-target-indices-after-sorting-array/) |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Python3 | [folder](Easy/2124-check-if-all-as-appears-before-all-bs/) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Python3 | [folder](Easy/2235-add-two-integers/) |

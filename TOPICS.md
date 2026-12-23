@@ -163,7 +163,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 
-## Two Pointers (32)
+## Two Pointers (33)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -186,6 +186,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #202 [Happy Number](Easy/0202-happy-number/) - Easy
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #295 [Find Median from Data Stream](Hard/0295-find-median-from-data-stream/) - Hard
 - #344 [Reverse String](Easy/0344-reverse-string/) - Easy
 - #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
 - #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
@@ -230,7 +231,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Sorting (21)
+## Sorting (22)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #56 [Merge Intervals](Medium/0056-merge-intervals/) - Medium
@@ -240,6 +241,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #217 [Contains Duplicate](Easy/0217-contains-duplicate/) - Easy
 - #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #295 [Find Median from Data Stream](Hard/0295-find-median-from-data-stream/) - Hard
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
@@ -525,6 +527,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
+## Heap (Priority Queue) (5)
+
+- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
+- #295 [Find Median from Data Stream](Hard/0295-find-median-from-data-stream/) - Hard
+- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
+
 ## Monotonic Stack (5)
 
 - #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
@@ -548,13 +558,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #202 [Happy Number](Easy/0202-happy-number/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
-## Heap (Priority Queue) (4)
-
-- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
-- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
-- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-- #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
-
 ## Bucket Sort (3)
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
@@ -566,6 +569,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
 - #1291 [Sequential Digits](Medium/1291-sequential-digits/) - Medium
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
+
+## Design (2)
+
+- #155 [Min Stack](Medium/0155-min-stack/) - Medium
+- #295 [Find Median from Data Stream](Hard/0295-find-median-from-data-stream/) - Hard
 
 ## Directed Acyclic Graph (2)
 
@@ -628,9 +636,9 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #2221 [Find Triangular Sum of an Array](Medium/2221-find-triangular-sum-of-an-array/) - Medium
 
-## Design (1)
+## Data Stream (1)
 
-- #155 [Min Stack](Medium/0155-min-stack/) - Medium
+- #295 [Find Median from Data Stream](Hard/0295-find-median-from-data-stream/) - Hard
 
 ## DP on Trees (1)
 

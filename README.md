@@ -8,18 +8,18 @@
 |------------|-----------------:|--------------------:|
 | Easy | 92 | 95 |
 | Medium | 83 | 90 |
-| Hard | 5 | 5 |
-| **Total** | **180** | **190** |
+| Hard | 6 | 6 |
+| **Total** | **181** | **191** |
 
-180 problem(s), 180 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-22).
+181 problem(s), 181 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-23).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 178 |
+| Python3 | 179 |
 | Java | 1 |
 | Python | 1 |
 
@@ -216,7 +216,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-### Hard (5)
+### Hard (6)
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -224,6 +224,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Python3 | [folder](Hard/0025-reverse-nodes-in-k-group/) |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Python3 | [folder](Hard/0041-first-missing-positive/) |
 | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Python3 | [folder](Hard/0084-largest-rectangle-in-histogram/) |
+| 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Python3 | [folder](Hard/0295-find-median-from-data-stream/) |
 | 1392 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | Python3 | [folder](Hard/1392-longest-happy-prefix/) |
 
 <!-- LEETCODE-SYNC-END -->

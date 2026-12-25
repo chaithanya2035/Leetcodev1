@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 93 | 96 |
-| Medium | 83 | 90 |
+| Medium | 84 | 91 |
 | Hard | 6 | 6 |
-| **Total** | **182** | **192** |
+| **Total** | **183** | **193** |
 
-182 problem(s), 182 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-23).
+183 problem(s), 183 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-25).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 180 |
+| Python3 | 181 |
 | Java | 1 |
 | Python | 1 |
 
@@ -127,7 +127,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (83)</summary>
+<details><summary><b>Medium</b> (84)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -178,6 +178,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python3 | [folder](Medium/0287-find-the-duplicate-number/) |
 | 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Python3 | [folder](Medium/0328-odd-even-linked-list/) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Python3 | [folder](Medium/0347-top-k-frequent-elements/) |
+| 394 | [Decode String](https://leetcode.com/problems/decode-string/) | Python3 | [folder](Medium/0394-decode-string/) |
 | 402 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | Python3 | [folder](Medium/0402-remove-k-digits/) |
 | 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Python3 | [folder](Medium/0438-find-all-anagrams-in-a-string/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python3 | [folder](Medium/0451-sort-characters-by-frequency/) |

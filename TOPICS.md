@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (81)
+## Array (82)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -38,6 +38,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #238 [Product of Array Except Self](Medium/0238-product-of-array-except-self/) - Medium
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #303 [Range Sum Query - Immutable](Easy/0303-range-sum-query-immutable/) - Easy
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #453 [Minimum Moves to Equal Array Elements](Medium/0453-minimum-moves-to-equal-array-elements/) - Medium
 - #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
@@ -415,6 +416,21 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 
+## Prefix Sum (12)
+
+- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
+- #238 [Product of Array Except Self](Medium/0238-product-of-array-except-self/) - Medium
+- #303 [Range Sum Query - Immutable](Easy/0303-range-sum-query-immutable/) - Easy
+- #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
+- #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
+- #1109 [Corporate Flight Bookings](Medium/1109-corporate-flight-bookings/) - Medium
+- #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
+- #1991 [Find the Middle Index in Array](Easy/1991-find-the-middle-index-in-array/) - Easy
+- #2256 [Minimum Average Difference](Medium/2256-minimum-average-difference/) - Medium
+- #2381 [Shifting Letters II](Medium/2381-shifting-letters-ii/) - Medium
+- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
+- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+
 ## Recursion (12)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
@@ -429,20 +445,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #326 [Power of Three](Easy/0326-power-of-three/) - Easy
 - #394 [Decode String](Medium/0394-decode-string/) - Medium
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-
-## Prefix Sum (11)
-
-- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
-- #238 [Product of Array Except Self](Medium/0238-product-of-array-except-self/) - Medium
-- #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
-- #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
-- #1109 [Corporate Flight Bookings](Medium/1109-corporate-flight-bookings/) - Medium
-- #1732 [Find the Highest Altitude](Easy/1732-find-the-highest-altitude/) - Easy
-- #1991 [Find the Middle Index in Array](Easy/1991-find-the-middle-index-in-array/) - Easy
-- #2256 [Minimum Average Difference](Medium/2256-minimum-average-difference/) - Medium
-- #2381 [Shifting Letters II](Medium/2381-shifting-letters-ii/) - Medium
-- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
-- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
 ## Counting (8)
 
@@ -569,16 +571,17 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 
+## Design (3)
+
+- #155 [Min Stack](Medium/0155-min-stack/) - Medium
+- #295 [Find Median from Data Stream](Hard/0295-find-median-from-data-stream/) - Hard
+- #303 [Range Sum Query - Immutable](Easy/0303-range-sum-query-immutable/) - Easy
+
 ## Enumeration (3)
 
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
 - #1291 [Sequential Digits](Medium/1291-sequential-digits/) - Medium
 - #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
-
-## Design (2)
-
-- #155 [Min Stack](Medium/0155-min-stack/) - Medium
-- #295 [Find Median from Data Stream](Hard/0295-find-median-from-data-stream/) - Hard
 
 ## Directed Acyclic Graph (2)
 

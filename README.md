@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 93 | 96 |
+| Easy | 94 | 97 |
 | Medium | 84 | 91 |
 | Hard | 6 | 6 |
-| **Total** | **183** | **193** |
+| **Total** | **184** | **194** |
 
-183 problem(s), 183 solution file(s) in this repository.
+184 problem(s), 184 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-25).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 181 |
+| Python3 | 182 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (93)</summary>
+<details><summary><b>Easy</b> (94)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -64,6 +64,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Python3 | [folder](Easy/0242-valid-anagram/) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Python3 | [folder](Easy/0258-add-digits/) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Python3 | [folder](Easy/0268-missing-number/) |
+| 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Python3 | [folder](Easy/0303-range-sum-query-immutable/) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Python3 | [folder](Easy/0326-power-of-three/) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Python3 | [folder](Easy/0344-reverse-string/) |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Python3 | [folder](Easy/0367-valid-perfect-square/) |

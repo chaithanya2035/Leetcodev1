@@ -87,6 +87,46 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
+## Math (37)
+
+- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
+- #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
+- #9 [Palindrome Number](Easy/0009-palindrome-number/) - Easy
+- #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
+- #66 [Plus One](Easy/0066-plus-one/) - Easy
+- #69 [Sqrt(x)](Easy/0069-sqrtx/) - Easy
+- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
+- #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
+- #172 [Factorial Trailing Zeroes](Medium/0172-factorial-trailing-zeroes/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
+- #202 [Happy Number](Easy/0202-happy-number/) - Easy
+- #204 [Count Primes](Medium/0204-count-primes/) - Medium
+- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
+- #258 [Add Digits](Easy/0258-add-digits/) - Easy
+- #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #319 [Bulb Switcher](Medium/0319-bulb-switcher/) - Medium
+- #326 [Power of Three](Easy/0326-power-of-three/) - Easy
+- #367 [Valid Perfect Square](Easy/0367-valid-perfect-square/) - Easy
+- #453 [Minimum Moves to Equal Array Elements](Medium/0453-minimum-moves-to-equal-array-elements/) - Medium
+- #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
+- #504 [Base 7](Easy/0504-base-7/) - Easy
+- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
+- #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
+- #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
+- #2221 [Find Triangular Sum of an Array](Medium/2221-find-triangular-sum-of-an-array/) - Medium
+- #2235 [Add Two Integers](Easy/2235-add-two-integers/) - Easy
+- #2520 [Count the Digits That Divide a Number](Easy/2520-count-the-digits-that-divide-a-number/) - Easy
+- #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
+- #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
+- #3622 [Check Divisibility by Digit Sum and Product](Easy/3622-check-divisibility-by-digit-sum-and-product/) - Easy
+- #3658 [GCD of Odd and Even Sums](Easy/3658-gcd-of-odd-and-even-sums/) - Easy
+- #3736 [Minimum Moves to Equal Array Elements III](Easy/3736-minimum-moves-to-equal-array-elements-iii/) - Easy
+- #3754 [Concatenate Non-Zero Digits and Multiply by Sum I](Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) - Easy
+- #3789 [Minimum Cost to Acquire Required Items](Medium/3789-minimum-cost-to-acquire-required-items/) - Medium
+- #3870 [Count Commas in Range](Easy/3870-count-commas-in-range/) - Easy
+- #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
+- #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
+
 ## String (37)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -126,45 +166,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
-
-## Math (36)
-
-- #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
-- #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
-- #9 [Palindrome Number](Easy/0009-palindrome-number/) - Easy
-- #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
-- #66 [Plus One](Easy/0066-plus-one/) - Easy
-- #69 [Sqrt(x)](Easy/0069-sqrtx/) - Easy
-- #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
-- #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
-- #172 [Factorial Trailing Zeroes](Medium/0172-factorial-trailing-zeroes/) - Medium
-- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
-- #202 [Happy Number](Easy/0202-happy-number/) - Easy
-- #204 [Count Primes](Medium/0204-count-primes/) - Medium
-- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
-- #258 [Add Digits](Easy/0258-add-digits/) - Easy
-- #268 [Missing Number](Easy/0268-missing-number/) - Easy
-- #326 [Power of Three](Easy/0326-power-of-three/) - Easy
-- #367 [Valid Perfect Square](Easy/0367-valid-perfect-square/) - Easy
-- #453 [Minimum Moves to Equal Array Elements](Medium/0453-minimum-moves-to-equal-array-elements/) - Medium
-- #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
-- #504 [Base 7](Easy/0504-base-7/) - Easy
-- #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
-- #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
-- #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
-- #2221 [Find Triangular Sum of an Array](Medium/2221-find-triangular-sum-of-an-array/) - Medium
-- #2235 [Add Two Integers](Easy/2235-add-two-integers/) - Easy
-- #2520 [Count the Digits That Divide a Number](Easy/2520-count-the-digits-that-divide-a-number/) - Easy
-- #3345 [Smallest Divisible Digit Product I](Easy/3345-smallest-divisible-digit-product-i/) - Easy
-- #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
-- #3622 [Check Divisibility by Digit Sum and Product](Easy/3622-check-divisibility-by-digit-sum-and-product/) - Easy
-- #3658 [GCD of Odd and Even Sums](Easy/3658-gcd-of-odd-and-even-sums/) - Easy
-- #3736 [Minimum Moves to Equal Array Elements III](Easy/3736-minimum-moves-to-equal-array-elements-iii/) - Easy
-- #3754 [Concatenate Non-Zero Digits and Multiply by Sum I](Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) - Easy
-- #3789 [Minimum Cost to Acquire Required Items](Medium/3789-minimum-cost-to-acquire-required-items/) - Medium
-- #3870 [Count Commas in Range](Easy/3870-count-commas-in-range/) - Easy
-- #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
-- #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
 ## Two Pointers (33)
 
@@ -640,6 +641,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Bracket Sequences (1)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
+
+## Brainteaser (1)
+
+- #319 [Bulb Switcher](Medium/0319-bulb-switcher/) - Medium
 
 ## Bubble Sort (1)
 

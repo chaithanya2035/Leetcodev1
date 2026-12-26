@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (82)
+## Array (83)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -85,6 +85,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3736 [Minimum Moves to Equal Array Elements III](Easy/3736-minimum-moves-to-equal-array-elements-iii/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
 ## Math (37)
@@ -203,7 +204,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
-## Hash Table (29)
+## Hash Table (30)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -234,8 +235,9 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3718 [Smallest Missing Multiple of K](Easy/3718-smallest-missing-multiple-of-k/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 
-## Sorting (22)
+## Sorting (23)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #56 [Merge Intervals](Medium/0056-merge-intervals/) - Medium
@@ -259,6 +261,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
 - #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 
 ## Linked List (20)
 
@@ -401,7 +404,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
-## Simulation (13)
+## Simulation (14)
 
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
@@ -416,6 +419,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 
 ## Prefix Sum (12)
 

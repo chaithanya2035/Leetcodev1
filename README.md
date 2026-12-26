@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 94 | 97 |
-| Medium | 84 | 91 |
+| Medium | 85 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **184** | **194** |
+| **Total** | **185** | **195** |
 
-184 problem(s), 184 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-25).
+185 problem(s), 185 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-26).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 182 |
+| Python3 | 183 |
 | Java | 1 |
 | Python | 1 |
 
@@ -128,7 +128,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (84)</summary>
+<details><summary><b>Medium</b> (85)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -177,6 +177,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Python3 | [folder](Medium/0230-kth-smallest-element-in-a-bst/) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Python3 | [folder](Medium/0238-product-of-array-except-self/) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Python3 | [folder](Medium/0287-find-the-duplicate-number/) |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Python3 | [folder](Medium/0319-bulb-switcher/) |
 | 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Python3 | [folder](Medium/0328-odd-even-linked-list/) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Python3 | [folder](Medium/0347-top-k-frequent-elements/) |
 | 394 | [Decode String](https://leetcode.com/problems/decode-string/) | Python3 | [folder](Medium/0394-decode-string/) |

@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 94 | 97 |
+| Easy | 95 | 98 |
 | Medium | 85 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **185** | **195** |
+| **Total** | **186** | **196** |
 
-185 problem(s), 185 solution file(s) in this repository.
+186 problem(s), 186 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-26).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 183 |
+| Python3 | 184 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (94)</summary>
+<details><summary><b>Easy</b> (95)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -122,6 +122,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Python3 | [folder](Easy/3731-find-missing-elements/) |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Python3 | [folder](Easy/3736-minimum-moves-to-equal-array-elements-iii/) |
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/) | Python3 | [folder](Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Python3 | [folder](Easy/3842-toggle-light-bulbs/) |
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels/) | Python3 | [folder](Easy/3856-trim-trailing-vowels/) |
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | Python3 | [folder](Easy/3870-count-commas-in-range/) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Python3 | [folder](Easy/3875-construct-uniform-parity-array-i/) |

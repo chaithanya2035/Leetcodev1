@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 96 | 99 |
-| Medium | 85 | 92 |
+| Medium | 86 | 93 |
 | Hard | 6 | 6 |
-| **Total** | **187** | **197** |
+| **Total** | **188** | **198** |
 
-187 problem(s), 187 solution file(s) in this repository.
+188 problem(s), 188 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-27).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 185 |
+| Python3 | 186 |
 | Java | 1 |
 | Python | 1 |
 
@@ -130,7 +130,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (85)</summary>
+<details><summary><b>Medium</b> (86)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -195,6 +195,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Python3 | [folder](Medium/0802-find-eventual-safe-states/) |
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Python3 | [folder](Medium/0841-keys-and-rooms/) |
 | 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Python3 | [folder](Medium/0881-boats-to-save-people/) |
+| 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Python3 | [folder](Medium/0904-fruit-into-baskets/) |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Python3 | [folder](Medium/1094-car-pooling/) |
 | 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Python3 | [folder](Medium/1109-corporate-flight-bookings/) |
 | 1288 | [Remove Covered Intervals](https://leetcode.com/problems/remove-covered-intervals/) | Python3 | [folder](Medium/1288-remove-covered-intervals/) |

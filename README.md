@@ -6,20 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 95 | 98 |
+| Easy | 96 | 99 |
 | Medium | 85 | 92 |
 | Hard | 6 | 6 |
-| **Total** | **186** | **196** |
+| **Total** | **187** | **197** |
 
-186 problem(s), 186 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-26).
+187 problem(s), 187 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-27).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 184 |
+| Python3 | 185 |
 | Java | 1 |
 | Python | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (95)</summary>
+<details><summary><b>Easy</b> (96)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -126,6 +126,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels/) | Python3 | [folder](Easy/3856-trim-trailing-vowels/) |
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | Python3 | [folder](Easy/3870-count-commas-in-range/) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Python3 | [folder](Easy/3875-construct-uniform-parity-array-i/) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Python3 | [folder](Easy/3894-traffic-signal-color/) |
 
 </details>
 

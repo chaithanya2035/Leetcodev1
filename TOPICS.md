@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (83)
+## Array (84)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -50,6 +50,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
 - #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #904 [Fruit Into Baskets](Medium/0904-fruit-into-baskets/) - Medium
 - #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1094 [Car Pooling](Medium/1094-car-pooling/) - Medium
 - #1109 [Corporate Flight Bookings](Medium/1109-corporate-flight-bookings/) - Medium
@@ -206,7 +207,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
-## Hash Table (30)
+## Hash Table (31)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -224,6 +225,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #904 [Fruit Into Baskets](Medium/0904-fruit-into-baskets/) - Medium
 - #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
 - #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
@@ -454,6 +456,18 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #394 [Decode String](Medium/0394-decode-string/) - Medium
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
+## Sliding Window (9)
+
+- #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
+- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
+- #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
+- #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
+- #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
+- #904 [Fruit Into Baskets](Medium/0904-fruit-into-baskets/) - Medium
+- #1343 [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) - Medium
+- #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
+- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
+
 ## Counting (8)
 
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
@@ -486,17 +500,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2567 [Minimum Score by Changing Two Elements](Medium/2567-minimum-score-by-changing-two-elements/) - Medium
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3789 [Minimum Cost to Acquire Required Items](Medium/3789-minimum-cost-to-acquire-required-items/) - Medium
-
-## Sliding Window (8)
-
-- #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
-- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
-- #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
-- #643 [Maximum Average Subarray I](Easy/0643-maximum-average-subarray-i/) - Easy
-- #713 [Subarray Product Less Than K](Medium/0713-subarray-product-less-than-k/) - Medium
-- #1343 [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) - Medium
-- #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
-- #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
 ## Bit Manipulation (7)
 

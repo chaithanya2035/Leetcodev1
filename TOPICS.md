@@ -88,7 +88,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## Math (37)
+## Math (38)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -127,8 +127,9 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3870 [Count Commas in Range](Easy/3870-count-commas-in-range/) - Easy
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
+- #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
-## String (37)
+## String (38)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -167,6 +168,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
+- #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
 ## Two Pointers (33)
 
@@ -404,7 +406,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
-## Simulation (14)
+## Simulation (15)
 
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
 - #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
@@ -420,6 +422,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
+- #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
 ## Prefix Sum (12)
 

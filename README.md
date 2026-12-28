@@ -7,19 +7,19 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 96 | 99 |
-| Medium | 86 | 93 |
+| Medium | 87 | 94 |
 | Hard | 6 | 6 |
-| **Total** | **188** | **198** |
+| **Total** | **189** | **199** |
 
-188 problem(s), 188 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-27).
+189 problem(s), 189 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-28).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python3 | 186 |
+| Python3 | 187 |
 | Java | 1 |
 | Python | 1 |
 
@@ -130,7 +130,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (86)</summary>
+<details><summary><b>Medium</b> (87)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -220,6 +220,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i/) | Python3 | [folder](Medium/3737-count-subarrays-with-majority-element-i/) |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Python3 | [folder](Medium/3789-minimum-cost-to-acquire-required-items/) |
 | 3871 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | Python3 | [folder](Medium/3871-count-commas-in-range-ii/) |
+| 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Python3 | [folder](Medium/3964-minimum-lights-to-illuminate-a-road/) |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (84)
+## Array (85)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -88,6 +88,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
+- #3964 [Minimum Lights to Illuminate a Road](Medium/3964-minimum-lights-to-illuminate-a-road/) - Medium
 
 ## Math (38)
 
@@ -426,7 +427,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 - #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
-## Prefix Sum (12)
+## Prefix Sum (13)
 
 - #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
 - #238 [Product of Array Except Self](Medium/0238-product-of-array-except-self/) - Medium
@@ -440,6 +441,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2381 [Shifting Letters II](Medium/2381-shifting-letters-ii/) - Medium
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+- #3964 [Minimum Lights to Illuminate a Road](Medium/3964-minimum-lights-to-illuminate-a-road/) - Medium
 
 ## Recursion (12)
 

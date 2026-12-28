@@ -7,11 +7,11 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 96 | 99 |
-| Medium | 87 | 94 |
+| Medium | 88 | 95 |
 | Hard | 6 | 6 |
-| **Total** | **189** | **199** |
+| **Total** | **190** | **200** |
 
-189 problem(s), 189 solution file(s) in this repository.
+190 problem(s), 190 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-28).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 
 | Language | Files |
 |----------|------:|
-| Python3 | 187 |
+| Python3 | 188 |
 | Java | 1 |
 | Python | 1 |
 
@@ -130,7 +130,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (87)</summary>
+<details><summary><b>Medium</b> (88)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -140,6 +140,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Python3 | [folder](Medium/0007-reverse-integer/) |
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Python3 | [folder](Medium/0008-string-to-integer-atoi/) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Python3 | [folder](Medium/0011-container-with-most-water/) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Python3 | [folder](Medium/0015-3sum/) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Python3 | [folder](Medium/0019-remove-nth-node-from-end-of-list/) |
 | 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Python3 | [folder](Medium/0024-swap-nodes-in-pairs/) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Python3 | [folder](Medium/0033-search-in-rotated-sorted-array/) |

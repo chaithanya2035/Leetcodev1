@@ -91,7 +91,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3964 [Minimum Lights to Illuminate a Road](Medium/3964-minimum-lights-to-illuminate-a-road/) - Medium
 
-## Math (38)
+## Math (39)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -105,6 +105,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #202 [Happy Number](Easy/0202-happy-number/) - Easy
 - #204 [Count Primes](Medium/0204-count-primes/) - Medium
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
 - #231 [Power of Two](Easy/0231-power-of-two/) - Easy
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
@@ -132,7 +133,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
-## String (38)
+## String (39)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -144,6 +145,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #58 [Length of Last Word](Easy/0058-length-of-last-word/) - Easy
 - #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
 - #165 [Compare Version Numbers](Medium/0165-compare-version-numbers/) - Medium
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
 - #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
 - #344 [Reverse String](Easy/0344-reverse-string/) - Easy
 - #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
@@ -357,7 +359,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 
-## Stack (16)
+## Stack (17)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
 - #84 [Largest Rectangle in Histogram](Hard/0084-largest-rectangle-in-histogram/) - Hard
@@ -365,6 +367,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
 - #155 [Min Stack](Medium/0155-min-stack/) - Medium
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
 - #394 [Decode String](Medium/0394-decode-string/) - Medium
 - #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
@@ -446,7 +449,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 - #3964 [Minimum Lights to Illuminate a Road](Medium/3964-minimum-lights-to-illuminate-a-road/) - Medium
 
-## Recursion (12)
+## Recursion (13)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #21 [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) - Easy
@@ -455,6 +458,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #50 [Pow(x, n)](Medium/0050-powx-n/) - Medium
 - #143 [Reorder List](Medium/0143-reorder-list/) - Medium
 - #203 [Remove Linked List Elements](Easy/0203-remove-linked-list-elements/) - Easy
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
 - #231 [Power of Two](Easy/0231-power-of-two/) - Easy
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
 - #326 [Power of Three](Easy/0326-power-of-three/) - Easy

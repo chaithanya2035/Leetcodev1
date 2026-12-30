@@ -6,12 +6,12 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 97 | 100 |
+| Easy | 98 | 101 |
 | Medium | 88 | 95 |
 | Hard | 7 | 7 |
-| **Total** | **192** | **202** |
+| **Total** | **193** | **203** |
 
-192 problem(s), 192 solution file(s) in this repository.
+193 problem(s), 193 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-30).
 > 10 solved problem(s) are not in this repository yet.
 
@@ -19,7 +19,7 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-3
 
 | Language | Files |
 |----------|------:|
-| Python3 | 189 |
+| Python3 | 190 |
 | Java | 1 |
 | MySQL | 1 |
 | Python | 1 |
@@ -28,7 +28,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (97)</summary>
+<details><summary><b>Easy</b> (98)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -101,6 +101,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Python3 | [folder](Easy/1971-find-if-path-exists-in-graph/) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Python3 | [folder](Easy/1979-find-greatest-common-divisor-of-array/) |
 | 1991 | [Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | Python3 | [folder](Easy/1991-find-the-middle-index-in-array/) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Python3 | [folder](Easy/2053-kth-distinct-string-in-an-array/) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python3 | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python3 | [folder](Easy/2089-find-target-indices-after-sorting-array/) |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Python3 | [folder](Easy/2124-check-if-all-as-appears-before-all-bs/) |

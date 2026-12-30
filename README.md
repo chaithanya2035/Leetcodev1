@@ -6,13 +6,13 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 96 | 99 |
+| Easy | 97 | 100 |
 | Medium | 88 | 95 |
 | Hard | 7 | 7 |
-| **Total** | **191** | **201** |
+| **Total** | **192** | **202** |
 
-191 problem(s), 191 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-29).
+192 problem(s), 192 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-30).
 > 10 solved problem(s) are not in this repository yet.
 
 ## Languages
@@ -21,13 +21,14 @@ Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-2
 |----------|------:|
 | Python3 | 189 |
 | Java | 1 |
+| MySQL | 1 |
 | Python | 1 |
 
 Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (96)</summary>
+<details><summary><b>Easy</b> (97)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -56,6 +57,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Java | [folder](Easy/0136-single-number/) |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Python3 | [folder](Easy/0141-linked-list-cycle/) |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Python3 | [folder](Easy/0160-intersection-of-two-linked-lists/) |
+| 175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | MySQL | [folder](Easy/0175-combine-two-tables/) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Python3 | [folder](Easy/0202-happy-number/) |
 | 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Python3 | [folder](Easy/0203-remove-linked-list-elements/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Python3 | [folder](Easy/0217-contains-duplicate/) |

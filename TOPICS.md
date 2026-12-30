@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (86)
+## Array (87)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #4 [Median of Two Sorted Arrays](Hard/0004-median-of-two-sorted-arrays/) - Hard
@@ -70,6 +70,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1967 [Number of Strings That Appear as Substrings in Word](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) - Easy
 - #1979 [Find Greatest Common Divisor of Array](Easy/1979-find-greatest-common-divisor-of-array/) - Easy
 - #1991 [Find the Middle Index in Array](Easy/1991-find-the-middle-index-in-array/) - Easy
+- #2053 [Kth Distinct String in an Array](Easy/2053-kth-distinct-string-in-an-array/) - Easy
 - #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 - #2161 [Partition Array According to Given Pivot](Medium/2161-partition-array-according-to-given-pivot/) - Medium
@@ -90,6 +91,49 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3964 [Minimum Lights to Illuminate a Road](Medium/3964-minimum-lights-to-illuminate-a-road/) - Medium
+
+## String (40)
+
+- #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
+- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
+- #8 [String to Integer (atoi)](Medium/0008-string-to-integer-atoi/) - Medium
+- #14 [Longest Common Prefix](Easy/0014-longest-common-prefix/) - Easy
+- #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
+- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
+- #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
+- #58 [Length of Last Word](Easy/0058-length-of-last-word/) - Easy
+- #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
+- #165 [Compare Version Numbers](Medium/0165-compare-version-numbers/) - Medium
+- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
+- #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
+- #344 [Reverse String](Easy/0344-reverse-string/) - Easy
+- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
+- #394 [Decode String](Medium/0394-decode-string/) - Medium
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
+- #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #504 [Base 7](Easy/0504-base-7/) - Easy
+- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
+- #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
+- #1392 [Longest Happy Prefix](Hard/1392-longest-happy-prefix/) - Hard
+- #1436 [Destination City](Easy/1436-destination-city/) - Easy
+- #1844 [Replace All Digits with Characters](Easy/1844-replace-all-digits-with-characters/) - Easy
+- #1967 [Number of Strings That Appear as Substrings in Word](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) - Easy
+- #2053 [Kth Distinct String in an Array](Easy/2053-kth-distinct-string-in-an-array/) - Easy
+- #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
+- #2124 [Check if All A's Appears Before All B's](Easy/2124-check-if-all-as-appears-before-all-bs/) - Easy
+- #2243 [Calculate Digit Sum of a String](Easy/2243-calculate-digit-sum-of-a-string/) - Easy
+- #2278 [Percentage of Letter in String](Easy/2278-percentage-of-letter-in-string/) - Easy
+- #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
+- #2381 [Shifting Letters II](Medium/2381-shifting-letters-ii/) - Medium
+- #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
+- #3110 [Score of a String](Easy/3110-score-of-a-string/) - Easy
+- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
+- #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
+- #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
+- #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
 ## Math (39)
 
@@ -133,48 +177,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
-## String (39)
-
-- #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
-- #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
-- #8 [String to Integer (atoi)](Medium/0008-string-to-integer-atoi/) - Medium
-- #14 [Longest Common Prefix](Easy/0014-longest-common-prefix/) - Easy
-- #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
-- #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
-- #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
-- #58 [Length of Last Word](Easy/0058-length-of-last-word/) - Easy
-- #125 [Valid Palindrome](Easy/0125-valid-palindrome/) - Easy
-- #165 [Compare Version Numbers](Medium/0165-compare-version-numbers/) - Medium
-- #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
-- #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
-- #344 [Reverse String](Easy/0344-reverse-string/) - Easy
-- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
-- #394 [Decode String](Medium/0394-decode-string/) - Medium
-- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
-- #438 [Find All Anagrams in a String](Medium/0438-find-all-anagrams-in-a-string/) - Medium
-- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-- #504 [Base 7](Easy/0504-base-7/) - Easy
-- #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
-- #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
-- #1392 [Longest Happy Prefix](Hard/1392-longest-happy-prefix/) - Hard
-- #1436 [Destination City](Easy/1436-destination-city/) - Easy
-- #1844 [Replace All Digits with Characters](Easy/1844-replace-all-digits-with-characters/) - Easy
-- #1967 [Number of Strings That Appear as Substrings in Word](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) - Easy
-- #2086 [Minimum Number of Food Buckets to Feed the Hamsters](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) - Medium
-- #2124 [Check if All A's Appears Before All B's](Easy/2124-check-if-all-as-appears-before-all-bs/) - Easy
-- #2243 [Calculate Digit Sum of a String](Easy/2243-calculate-digit-sum-of-a-string/) - Easy
-- #2278 [Percentage of Letter in String](Easy/2278-percentage-of-letter-in-string/) - Easy
-- #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
-- #2381 [Shifting Letters II](Medium/2381-shifting-letters-ii/) - Medium
-- #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
-- #3110 [Score of a String](Easy/3110-score-of-a-string/) - Easy
-- #3211 [Generate Binary Strings Without Adjacent Zeros](Medium/3211-generate-binary-strings-without-adjacent-zeros/) - Medium
-- #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
-- #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
-- #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
-
 ## Two Pointers (34)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -212,7 +214,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2938 [Separate Black and White Balls](Medium/2938-separate-black-and-white-balls/) - Medium
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 
-## Hash Table (31)
+## Hash Table (32)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -237,6 +239,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
 - #1436 [Destination City](Easy/1436-destination-city/) - Easy
 - #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
+- #2053 [Kth Distinct String in an Array](Easy/2053-kth-distinct-string-in-an-array/) - Easy
 - #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
 - #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
 - #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
@@ -465,6 +468,18 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #394 [Decode String](Medium/0394-decode-string/) - Medium
 - #509 [Fibonacci Number](Easy/0509-fibonacci-number/) - Easy
 
+## Counting (9)
+
+- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
+- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
+- #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
+- #2053 [Kth Distinct String in an Array](Easy/2053-kth-distinct-string-in-an-array/) - Easy
+- #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
+- #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
+- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
+
 ## Sliding Window (9)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -476,17 +491,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1343 [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) - Medium
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
-
-## Counting (8)
-
-- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
-- #387 [First Unique Character in a String](Easy/0387-first-unique-character-in-a-string/) - Easy
-- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-- #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
-- #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
-- #2287 [Rearrange Characters to Make Target String](Easy/2287-rearrange-characters-to-make-target-string/) - Easy
-- #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
-- #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
 ## Dynamic Programming (8)
 

@@ -677,6 +677,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #295 [Find Median from Data Stream](Hard/0295-find-median-from-data-stream/) - Hard
 
+## Database (1)
+
+- #175 [Combine Two Tables](Easy/0175-combine-two-tables/) - Easy
+
 ## DP on Trees (1)
 
 - #543 [Diameter of Binary Tree](Easy/0543-diameter-of-binary-tree/) - Easy
